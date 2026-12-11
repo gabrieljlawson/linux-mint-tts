@@ -1,38 +1,53 @@
-# Linux Mint TTS
+# Text to Speech for Linux Mint
 
-Linux Mint TTS started as an attempt to solve a practical problem: getting reliable text-to-speech playback working smoothly with Scrivener on Linux Mint.
+Text to Speech for Linux Mint (TTS) is a free, easy-to-use utility that allows Linux Mint users to listen to written text using Microsoft's natural-sounding neural voices.
 
-The project eventually evolved into a standalone clipboard-based TTS utility for Linux Mint Cinnamon with:
+## Download the Latest Version
 
-- keyboard shortcut support
-- pause/resume/stop controls
-- voice audition and language selection
-- automatic shortcut conflict handling
-- uninstall support
-- X11 clipboard support with Wayland fallback support
+[**Download Text to Speech for Linux Mint**](../../releases/latest)
 
-The app now works independently of Scrivener and can be used with virtually any application that supports copy/paste.
+Visit the release page to download the latest installation package and view installation instructions.
 
-Tested primarily on:
+## Project Overview
 
-- Linux Mint Cinnamon 22.2
-- Linux Mint Cinnamon 22.3
+Text to Speech for Linux Mint started as an attempt to solve a practical problem: getting reliable text-to-speech playback working smoothly with Scrivener on Linux Mint.
 
----
+The project eventually evolved into a standalone, clipboard-based text-to-speech utility designed for Linux Mint Cinnamon.
+
+The application now works independently of Scrivener and can be used with virtually any application that allows text to be copied to the clipboard, including word processors, web browsers, email applications, and PDF readers.
+
+## How It Works
+
+Simply select the desired text, copy it to the clipboard, and use a keyboard shortcut to begin listening.
+
+Because the application reads a copy of the text from the clipboard rather than directly from the source document, users can edit, remove, or add to the original document during or after playback without interrupting the reading process.
+
+This makes the application particularly useful for writers, editors, and anyone who wants to proofread their work by listening to it.
 
 ## Features
 
-- Clipboard speech playback
+- Clipboard-based speech playback
+- Application-independent operation
+- Ability to edit the original document during playback
+- Natural-sounding Microsoft neural voices
 - Keyboard shortcut support
 - Pause / Resume / Stop controls
 - Voice audition and language selection
 - Configurable default voice
 - Automatic keyboard shortcut conflict handling
+- Automatic installation of required software
+- Automatic updating of the edge-tts speech engine during installation
+- Desktop and application menu integration
 - Safe uninstall support
 - X11 clipboard support
 - Wayland clipboard fallback support
 
----
+## Tested primarily on:
+
+- Linux Mint Cinnamon 22.2
+- Linux Mint Cinnamon 22.3
+
+An active internet connection is required during installation and text-to-speech playback.
 
 ## Screenshots
 
